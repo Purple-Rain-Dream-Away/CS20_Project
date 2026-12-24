@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.8.0" version="1.0">
+  <lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Memory" name="2"/>
+  <lib desc="#Base" name="3"/>
+  <lib desc="file#plexers.circ" name="10"/>
+  <main name="regE32"/>
+  <options><a name="gateUndefined" val="ignore"/><a name="simlimit" val="1000"/></options>
+  <mappings><tool lib="3" map="Button2" name="Menu Tool"/><tool lib="3" map="Button3" name="Menu Tool"/></mappings>
+  <toolbar><tool lib="3" name="Poke Tool"/><tool lib="3" name="Edit Tool"/><tool lib="3" name="Wiring Tool"/></toolbar>
+  <circuit name="reg9">
+    <a name="appearance" val="custom"/>
+    <appear>
+    <rect fill="none" height="70" stroke="#000000" stroke-width="2" width="200" x="60" y="40"/>
+    <text font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="160" y="125">reg9</text>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="64">d</text>
+    <circ-port dir="in" pin="80,60" x="50" y="60"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="84">clk</text>
+    <circ-port dir="in" pin="80,100" x="50" y="80"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="end" x="255" y="64">q</text>
+    <circ-port dir="out" pin="720,60" x="270" y="60"/>
+    <circ-anchor facing="east" x="270" y="60"/>
+    </appear>
+    <comp lib="0" loc="(80,60)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="9"/><a name="label" val="d"/></comp>
+    <wire from="(80,60)" to="(100,60)"/>
+    <comp lib="0" loc="(100,60)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="9"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(80,100)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="1"/><a name="label" val="clk"/></comp>
+    <wire from="(80,100)" to="(100,100)"/>
+    <comp lib="0" loc="(100,100)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(360,60)" name="Splitter"><a name="appear" val="right"/><a name="facing" val="east"/><a name="spacing" val="2"/><a name="fanout" val="9"/><a name="incoming" val="9"/><a name="bit0" val="0"/><a name="bit1" val="1"/><a name="bit2" val="2"/><a name="bit3" val="3"/><a name="bit4" val="4"/><a name="bit5" val="5"/><a name="bit6" val="6"/><a name="bit7" val="7"/><a name="bit8" val="8"/></comp>
+    <wire from="(340,60)" to="(360,60)"/>
+    <comp lib="0" loc="(340,60)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="9"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,70)" to="(400,70)"/>
+    <comp lib="0" loc="(400,70)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,90)" to="(400,90)"/>
+    <comp lib="0" loc="(400,90)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,110)" to="(400,110)"/>
+    <comp lib="0" loc="(400,110)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,130)" to="(400,130)"/>
+    <comp lib="0" loc="(400,130)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,150)" to="(400,150)"/>
+    <comp lib="0" loc="(400,150)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,170)" to="(400,170)"/>
+    <comp lib="0" loc="(400,170)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,190)" to="(400,190)"/>
+    <comp lib="0" loc="(400,190)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,210)" to="(400,210)"/>
+    <comp lib="0" loc="(400,210)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,230)" to="(400,230)"/>
+    <comp lib="0" loc="(400,230)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,280)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,290)" to="(350,290)"/>
+    <comp lib="0" loc="(330,290)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,330)" to="(350,330)"/>
+    <comp lib="0" loc="(330,330)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,290)" to="(430,290)"/>
+    <comp lib="0" loc="(430,290)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,370)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,380)" to="(350,380)"/>
+    <comp lib="0" loc="(330,380)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,420)" to="(350,420)"/>
+    <comp lib="0" loc="(330,420)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,380)" to="(430,380)"/>
+    <comp lib="0" loc="(430,380)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,460)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,470)" to="(350,470)"/>
+    <comp lib="0" loc="(330,470)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,510)" to="(350,510)"/>
+    <comp lib="0" loc="(330,510)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,470)" to="(430,470)"/>
+    <comp lib="0" loc="(430,470)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,550)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,560)" to="(350,560)"/>
+    <comp lib="0" loc="(330,560)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,600)" to="(350,600)"/>
+    <comp lib="0" loc="(330,600)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,560)" to="(430,560)"/>
+    <comp lib="0" loc="(430,560)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,640)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,650)" to="(350,650)"/>
+    <comp lib="0" loc="(330,650)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,690)" to="(350,690)"/>
+    <comp lib="0" loc="(330,690)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,650)" to="(430,650)"/>
+    <comp lib="0" loc="(430,650)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,730)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,740)" to="(350,740)"/>
+    <comp lib="0" loc="(330,740)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,780)" to="(350,780)"/>
+    <comp lib="0" loc="(330,780)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,740)" to="(430,740)"/>
+    <comp lib="0" loc="(430,740)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,820)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,830)" to="(350,830)"/>
+    <comp lib="0" loc="(330,830)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,870)" to="(350,870)"/>
+    <comp lib="0" loc="(330,870)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,830)" to="(430,830)"/>
+    <comp lib="0" loc="(430,830)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,910)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,920)" to="(350,920)"/>
+    <comp lib="0" loc="(330,920)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,960)" to="(350,960)"/>
+    <comp lib="0" loc="(330,960)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,920)" to="(430,920)"/>
+    <comp lib="0" loc="(430,920)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,1000)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,1010)" to="(350,1010)"/>
+    <comp lib="0" loc="(330,1010)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,1050)" to="(350,1050)"/>
+    <comp lib="0" loc="(330,1050)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,1010)" to="(430,1010)"/>
+    <comp lib="0" loc="(430,1010)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(400,1090)" name="Splitter"><a name="appear" val="left"/><a name="facing" val="west"/><a name="spacing" val="2"/><a name="fanout" val="9"/><a name="incoming" val="9"/><a name="bit0" val="0"/><a name="bit1" val="1"/><a name="bit2" val="2"/><a name="bit3" val="3"/><a name="bit4" val="4"/><a name="bit5" val="5"/><a name="bit6" val="6"/><a name="bit7" val="7"/><a name="bit8" val="8"/></comp>
+    <wire from="(400,1090)" to="(420,1090)"/>
+    <comp lib="0" loc="(420,1090)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="9"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1100)" to="(380,1100)"/>
+    <comp lib="0" loc="(360,1100)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1120)" to="(380,1120)"/>
+    <comp lib="0" loc="(360,1120)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1140)" to="(380,1140)"/>
+    <comp lib="0" loc="(360,1140)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1160)" to="(380,1160)"/>
+    <comp lib="0" loc="(360,1160)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1180)" to="(380,1180)"/>
+    <comp lib="0" loc="(360,1180)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1200)" to="(380,1200)"/>
+    <comp lib="0" loc="(360,1200)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1220)" to="(380,1220)"/>
+    <comp lib="0" loc="(360,1220)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1240)" to="(380,1240)"/>
+    <comp lib="0" loc="(360,1240)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,1260)" to="(380,1260)"/>
+    <comp lib="0" loc="(360,1260)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(720,60)" name="Pin"><a name="appearance" val="classic"/><a name="facing" val="west"/><a name="output" val="true"/><a name="width" val="9"/><a name="label" val="q"/><a name="radix" val="16"/></comp>
+    <wire from="(700,60)" to="(720,60)"/>
+    <comp lib="0" loc="(700,60)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="9"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+  </circuit>
+  <circuit name="reg32">
+    <a name="appearance" val="custom"/>
+    <appear>
+    <rect fill="none" height="70" stroke="#000000" stroke-width="2" width="200" x="60" y="40"/>
+    <text font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="160" y="125">reg32</text>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="64">d</text>
+    <circ-port dir="in" pin="80,60" x="50" y="60"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="84">clk</text>
+    <circ-port dir="in" pin="80,100" x="50" y="80"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="end" x="255" y="64">q</text>
+    <circ-port dir="out" pin="1980,60" x="270" y="60"/>
+    <circ-anchor facing="east" x="270" y="60"/>
+    </appear>
+    <comp lib="0" loc="(80,60)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="32"/><a name="label" val="d"/></comp>
+    <wire from="(80,60)" to="(100,60)"/>
+    <comp lib="0" loc="(100,60)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="32"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(80,100)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="1"/><a name="label" val="clk"/></comp>
+    <wire from="(80,100)" to="(100,100)"/>
+    <comp lib="0" loc="(100,100)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(360,60)" name="Splitter"><a name="appear" val="right"/><a name="facing" val="east"/><a name="spacing" val="2"/><a name="fanout" val="32"/><a name="incoming" val="32"/><a name="bit0" val="0"/><a name="bit1" val="1"/><a name="bit2" val="2"/><a name="bit3" val="3"/><a name="bit4" val="4"/><a name="bit5" val="5"/><a name="bit6" val="6"/><a name="bit7" val="7"/><a name="bit8" val="8"/><a name="bit9" val="9"/><a name="bit10" val="10"/><a name="bit11" val="11"/><a name="bit12" val="12"/><a name="bit13" val="13"/><a name="bit14" val="14"/><a name="bit15" val="15"/><a name="bit16" val="16"/><a name="bit17" val="17"/><a name="bit18" val="18"/><a name="bit19" val="19"/><a name="bit20" val="20"/><a name="bit21" val="21"/><a name="bit22" val="22"/><a name="bit23" val="23"/><a name="bit24" val="24"/><a name="bit25" val="25"/><a name="bit26" val="26"/><a name="bit27" val="27"/><a name="bit28" val="28"/><a name="bit29" val="29"/><a name="bit30" val="30"/><a name="bit31" val="31"/></comp>
+    <wire from="(340,60)" to="(360,60)"/>
+    <comp lib="0" loc="(340,60)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,70)" to="(400,70)"/>
+    <comp lib="0" loc="(400,70)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,90)" to="(400,90)"/>
+    <comp lib="0" loc="(400,90)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,110)" to="(400,110)"/>
+    <comp lib="0" loc="(400,110)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,130)" to="(400,130)"/>
+    <comp lib="0" loc="(400,130)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,150)" to="(400,150)"/>
+    <comp lib="0" loc="(400,150)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,170)" to="(400,170)"/>
+    <comp lib="0" loc="(400,170)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,190)" to="(400,190)"/>
+    <comp lib="0" loc="(400,190)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,210)" to="(400,210)"/>
+    <comp lib="0" loc="(400,210)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,230)" to="(400,230)"/>
+    <comp lib="0" loc="(400,230)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,250)" to="(400,250)"/>
+    <comp lib="0" loc="(400,250)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d9"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,270)" to="(400,270)"/>
+    <comp lib="0" loc="(400,270)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d10"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,290)" to="(400,290)"/>
+    <comp lib="0" loc="(400,290)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d11"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,310)" to="(400,310)"/>
+    <comp lib="0" loc="(400,310)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d12"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,330)" to="(400,330)"/>
+    <comp lib="0" loc="(400,330)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d13"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,350)" to="(400,350)"/>
+    <comp lib="0" loc="(400,350)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d14"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,370)" to="(400,370)"/>
+    <comp lib="0" loc="(400,370)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d15"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,390)" to="(400,390)"/>
+    <comp lib="0" loc="(400,390)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d16"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,410)" to="(400,410)"/>
+    <comp lib="0" loc="(400,410)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d17"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,430)" to="(400,430)"/>
+    <comp lib="0" loc="(400,430)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d18"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,450)" to="(400,450)"/>
+    <comp lib="0" loc="(400,450)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d19"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,470)" to="(400,470)"/>
+    <comp lib="0" loc="(400,470)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d20"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,490)" to="(400,490)"/>
+    <comp lib="0" loc="(400,490)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d21"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,510)" to="(400,510)"/>
+    <comp lib="0" loc="(400,510)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d22"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,530)" to="(400,530)"/>
+    <comp lib="0" loc="(400,530)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d23"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,550)" to="(400,550)"/>
+    <comp lib="0" loc="(400,550)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d24"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,570)" to="(400,570)"/>
+    <comp lib="0" loc="(400,570)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d25"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,590)" to="(400,590)"/>
+    <comp lib="0" loc="(400,590)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d26"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,610)" to="(400,610)"/>
+    <comp lib="0" loc="(400,610)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d27"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,630)" to="(400,630)"/>
+    <comp lib="0" loc="(400,630)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d28"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,650)" to="(400,650)"/>
+    <comp lib="0" loc="(400,650)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d29"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,670)" to="(400,670)"/>
+    <comp lib="0" loc="(400,670)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d30"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(380,690)" to="(400,690)"/>
+    <comp lib="0" loc="(400,690)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="d31"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,740)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,750)" to="(350,750)"/>
+    <comp lib="0" loc="(330,750)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,790)" to="(350,790)"/>
+    <comp lib="0" loc="(330,790)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,750)" to="(430,750)"/>
+    <comp lib="0" loc="(430,750)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,830)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,840)" to="(350,840)"/>
+    <comp lib="0" loc="(330,840)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,880)" to="(350,880)"/>
+    <comp lib="0" loc="(330,880)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,840)" to="(430,840)"/>
+    <comp lib="0" loc="(430,840)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,920)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,930)" to="(350,930)"/>
+    <comp lib="0" loc="(330,930)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,970)" to="(350,970)"/>
+    <comp lib="0" loc="(330,970)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,930)" to="(430,930)"/>
+    <comp lib="0" loc="(430,930)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,1010)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,1020)" to="(350,1020)"/>
+    <comp lib="0" loc="(330,1020)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,1060)" to="(350,1060)"/>
+    <comp lib="0" loc="(330,1060)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,1020)" to="(430,1020)"/>
+    <comp lib="0" loc="(430,1020)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,1100)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,1110)" to="(350,1110)"/>
+    <comp lib="0" loc="(330,1110)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,1150)" to="(350,1150)"/>
+    <comp lib="0" loc="(330,1150)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,1110)" to="(430,1110)"/>
+    <comp lib="0" loc="(430,1110)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,1190)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,1200)" to="(350,1200)"/>
+    <comp lib="0" loc="(330,1200)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,1240)" to="(350,1240)"/>
+    <comp lib="0" loc="(330,1240)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,1200)" to="(430,1200)"/>
+    <comp lib="0" loc="(430,1200)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(360,1280)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(330,1290)" to="(350,1290)"/>
+    <comp lib="0" loc="(330,1290)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(330,1330)" to="(350,1330)"/>
+    <comp lib="0" loc="(330,1330)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(410,1290)" to="(430,1290)"/>
+    <comp lib="0" loc="(430,1290)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,60)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,70)" to="(770,70)"/>
+    <comp lib="0" loc="(750,70)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,110)" to="(770,110)"/>
+    <comp lib="0" loc="(750,110)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,70)" to="(850,70)"/>
+    <comp lib="0" loc="(850,70)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,150)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,160)" to="(770,160)"/>
+    <comp lib="0" loc="(750,160)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,200)" to="(770,200)"/>
+    <comp lib="0" loc="(750,200)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,160)" to="(850,160)"/>
+    <comp lib="0" loc="(850,160)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,240)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,250)" to="(770,250)"/>
+    <comp lib="0" loc="(750,250)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d9"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,290)" to="(770,290)"/>
+    <comp lib="0" loc="(750,290)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,250)" to="(850,250)"/>
+    <comp lib="0" loc="(850,250)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q9"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,330)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,340)" to="(770,340)"/>
+    <comp lib="0" loc="(750,340)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d10"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,380)" to="(770,380)"/>
+    <comp lib="0" loc="(750,380)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,340)" to="(850,340)"/>
+    <comp lib="0" loc="(850,340)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q10"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,420)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,430)" to="(770,430)"/>
+    <comp lib="0" loc="(750,430)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d11"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,470)" to="(770,470)"/>
+    <comp lib="0" loc="(750,470)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,430)" to="(850,430)"/>
+    <comp lib="0" loc="(850,430)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q11"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,510)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,520)" to="(770,520)"/>
+    <comp lib="0" loc="(750,520)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d12"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,560)" to="(770,560)"/>
+    <comp lib="0" loc="(750,560)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,520)" to="(850,520)"/>
+    <comp lib="0" loc="(850,520)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q12"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,600)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,610)" to="(770,610)"/>
+    <comp lib="0" loc="(750,610)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d13"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,650)" to="(770,650)"/>
+    <comp lib="0" loc="(750,650)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,610)" to="(850,610)"/>
+    <comp lib="0" loc="(850,610)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q13"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,690)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,700)" to="(770,700)"/>
+    <comp lib="0" loc="(750,700)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d14"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,740)" to="(770,740)"/>
+    <comp lib="0" loc="(750,740)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,700)" to="(850,700)"/>
+    <comp lib="0" loc="(850,700)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q14"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,780)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,790)" to="(770,790)"/>
+    <comp lib="0" loc="(750,790)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d15"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,830)" to="(770,830)"/>
+    <comp lib="0" loc="(750,830)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,790)" to="(850,790)"/>
+    <comp lib="0" loc="(850,790)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q15"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,870)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,880)" to="(770,880)"/>
+    <comp lib="0" loc="(750,880)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d16"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,920)" to="(770,920)"/>
+    <comp lib="0" loc="(750,920)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,880)" to="(850,880)"/>
+    <comp lib="0" loc="(850,880)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q16"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,960)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,970)" to="(770,970)"/>
+    <comp lib="0" loc="(750,970)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d17"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,1010)" to="(770,1010)"/>
+    <comp lib="0" loc="(750,1010)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,970)" to="(850,970)"/>
+    <comp lib="0" loc="(850,970)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q17"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,1050)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,1060)" to="(770,1060)"/>
+    <comp lib="0" loc="(750,1060)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d18"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,1100)" to="(770,1100)"/>
+    <comp lib="0" loc="(750,1100)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,1060)" to="(850,1060)"/>
+    <comp lib="0" loc="(850,1060)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q18"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,1140)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,1150)" to="(770,1150)"/>
+    <comp lib="0" loc="(750,1150)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d19"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,1190)" to="(770,1190)"/>
+    <comp lib="0" loc="(750,1190)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,1150)" to="(850,1150)"/>
+    <comp lib="0" loc="(850,1150)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q19"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,1230)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,1240)" to="(770,1240)"/>
+    <comp lib="0" loc="(750,1240)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d20"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,1280)" to="(770,1280)"/>
+    <comp lib="0" loc="(750,1280)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,1240)" to="(850,1240)"/>
+    <comp lib="0" loc="(850,1240)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q20"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(780,1320)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(750,1330)" to="(770,1330)"/>
+    <comp lib="0" loc="(750,1330)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d21"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(750,1370)" to="(770,1370)"/>
+    <comp lib="0" loc="(750,1370)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(830,1330)" to="(850,1330)"/>
+    <comp lib="0" loc="(850,1330)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q21"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,60)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,70)" to="(1190,70)"/>
+    <comp lib="0" loc="(1170,70)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d22"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,110)" to="(1190,110)"/>
+    <comp lib="0" loc="(1170,110)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,70)" to="(1270,70)"/>
+    <comp lib="0" loc="(1270,70)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q22"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,150)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,160)" to="(1190,160)"/>
+    <comp lib="0" loc="(1170,160)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d23"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,200)" to="(1190,200)"/>
+    <comp lib="0" loc="(1170,200)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,160)" to="(1270,160)"/>
+    <comp lib="0" loc="(1270,160)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q23"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,240)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,250)" to="(1190,250)"/>
+    <comp lib="0" loc="(1170,250)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d24"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,290)" to="(1190,290)"/>
+    <comp lib="0" loc="(1170,290)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,250)" to="(1270,250)"/>
+    <comp lib="0" loc="(1270,250)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q24"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,330)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,340)" to="(1190,340)"/>
+    <comp lib="0" loc="(1170,340)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d25"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,380)" to="(1190,380)"/>
+    <comp lib="0" loc="(1170,380)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,340)" to="(1270,340)"/>
+    <comp lib="0" loc="(1270,340)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q25"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,420)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,430)" to="(1190,430)"/>
+    <comp lib="0" loc="(1170,430)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d26"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,470)" to="(1190,470)"/>
+    <comp lib="0" loc="(1170,470)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,430)" to="(1270,430)"/>
+    <comp lib="0" loc="(1270,430)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q26"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,510)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,520)" to="(1190,520)"/>
+    <comp lib="0" loc="(1170,520)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d27"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,560)" to="(1190,560)"/>
+    <comp lib="0" loc="(1170,560)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,520)" to="(1270,520)"/>
+    <comp lib="0" loc="(1270,520)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q27"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,600)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,610)" to="(1190,610)"/>
+    <comp lib="0" loc="(1170,610)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d28"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,650)" to="(1190,650)"/>
+    <comp lib="0" loc="(1170,650)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,610)" to="(1270,610)"/>
+    <comp lib="0" loc="(1270,610)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q28"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,690)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,700)" to="(1190,700)"/>
+    <comp lib="0" loc="(1170,700)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d29"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,740)" to="(1190,740)"/>
+    <comp lib="0" loc="(1170,740)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,700)" to="(1270,700)"/>
+    <comp lib="0" loc="(1270,700)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q29"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,780)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,790)" to="(1190,790)"/>
+    <comp lib="0" loc="(1170,790)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d30"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,830)" to="(1190,830)"/>
+    <comp lib="0" loc="(1170,830)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,790)" to="(1270,790)"/>
+    <comp lib="0" loc="(1270,790)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q30"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="2" loc="(1200,870)" name="D Flip-Flop"><a name="appearance" val="logisim_evolution"/></comp>
+    <wire from="(1170,880)" to="(1190,880)"/>
+    <comp lib="0" loc="(1170,880)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="d31"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1170,920)" to="(1190,920)"/>
+    <comp lib="0" loc="(1170,920)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1250,880)" to="(1270,880)"/>
+    <comp lib="0" loc="(1270,880)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="q31"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(1660,60)" name="Splitter"><a name="appear" val="left"/><a name="facing" val="west"/><a name="spacing" val="2"/><a name="fanout" val="32"/><a name="incoming" val="32"/><a name="bit0" val="0"/><a name="bit1" val="1"/><a name="bit2" val="2"/><a name="bit3" val="3"/><a name="bit4" val="4"/><a name="bit5" val="5"/><a name="bit6" val="6"/><a name="bit7" val="7"/><a name="bit8" val="8"/><a name="bit9" val="9"/><a name="bit10" val="10"/><a name="bit11" val="11"/><a name="bit12" val="12"/><a name="bit13" val="13"/><a name="bit14" val="14"/><a name="bit15" val="15"/><a name="bit16" val="16"/><a name="bit17" val="17"/><a name="bit18" val="18"/><a name="bit19" val="19"/><a name="bit20" val="20"/><a name="bit21" val="21"/><a name="bit22" val="22"/><a name="bit23" val="23"/><a name="bit24" val="24"/><a name="bit25" val="25"/><a name="bit26" val="26"/><a name="bit27" val="27"/><a name="bit28" val="28"/><a name="bit29" val="29"/><a name="bit30" val="30"/><a name="bit31" val="31"/></comp>
+    <wire from="(1660,60)" to="(1680,60)"/>
+    <comp lib="0" loc="(1680,60)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="32"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,70)" to="(1640,70)"/>
+    <comp lib="0" loc="(1620,70)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q0"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,90)" to="(1640,90)"/>
+    <comp lib="0" loc="(1620,90)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q1"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,110)" to="(1640,110)"/>
+    <comp lib="0" loc="(1620,110)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q2"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,130)" to="(1640,130)"/>
+    <comp lib="0" loc="(1620,130)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q3"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,150)" to="(1640,150)"/>
+    <comp lib="0" loc="(1620,150)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q4"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,170)" to="(1640,170)"/>
+    <comp lib="0" loc="(1620,170)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q5"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,190)" to="(1640,190)"/>
+    <comp lib="0" loc="(1620,190)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q6"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,210)" to="(1640,210)"/>
+    <comp lib="0" loc="(1620,210)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q7"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,230)" to="(1640,230)"/>
+    <comp lib="0" loc="(1620,230)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q8"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,250)" to="(1640,250)"/>
+    <comp lib="0" loc="(1620,250)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q9"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,270)" to="(1640,270)"/>
+    <comp lib="0" loc="(1620,270)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q10"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,290)" to="(1640,290)"/>
+    <comp lib="0" loc="(1620,290)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q11"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,310)" to="(1640,310)"/>
+    <comp lib="0" loc="(1620,310)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q12"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,330)" to="(1640,330)"/>
+    <comp lib="0" loc="(1620,330)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q13"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,350)" to="(1640,350)"/>
+    <comp lib="0" loc="(1620,350)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q14"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,370)" to="(1640,370)"/>
+    <comp lib="0" loc="(1620,370)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q15"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,390)" to="(1640,390)"/>
+    <comp lib="0" loc="(1620,390)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q16"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,410)" to="(1640,410)"/>
+    <comp lib="0" loc="(1620,410)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q17"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,430)" to="(1640,430)"/>
+    <comp lib="0" loc="(1620,430)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q18"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,450)" to="(1640,450)"/>
+    <comp lib="0" loc="(1620,450)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q19"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,470)" to="(1640,470)"/>
+    <comp lib="0" loc="(1620,470)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q20"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,490)" to="(1640,490)"/>
+    <comp lib="0" loc="(1620,490)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q21"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,510)" to="(1640,510)"/>
+    <comp lib="0" loc="(1620,510)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q22"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,530)" to="(1640,530)"/>
+    <comp lib="0" loc="(1620,530)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q23"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,550)" to="(1640,550)"/>
+    <comp lib="0" loc="(1620,550)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q24"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,570)" to="(1640,570)"/>
+    <comp lib="0" loc="(1620,570)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q25"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,590)" to="(1640,590)"/>
+    <comp lib="0" loc="(1620,590)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q26"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,610)" to="(1640,610)"/>
+    <comp lib="0" loc="(1620,610)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q27"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,630)" to="(1640,630)"/>
+    <comp lib="0" loc="(1620,630)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q28"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,650)" to="(1640,650)"/>
+    <comp lib="0" loc="(1620,650)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q29"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,670)" to="(1640,670)"/>
+    <comp lib="0" loc="(1620,670)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q30"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(1620,690)" to="(1640,690)"/>
+    <comp lib="0" loc="(1620,690)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="q31"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(1980,60)" name="Pin"><a name="appearance" val="classic"/><a name="facing" val="west"/><a name="output" val="true"/><a name="width" val="32"/><a name="label" val="q"/><a name="radix" val="16"/></comp>
+    <wire from="(1960,60)" to="(1980,60)"/>
+    <comp lib="0" loc="(1960,60)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+  </circuit>
+  <circuit name="regE32">
+    <a name="appearance" val="custom"/>
+    <appear>
+    <rect fill="none" height="90" stroke="#000000" stroke-width="2" width="200" x="60" y="40"/>
+    <text font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="160" y="145">regE32</text>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="64">d</text>
+    <circ-port dir="in" pin="80,60" x="50" y="60"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="84">we</text>
+    <circ-port dir="in" pin="80,100" x="50" y="80"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="start" x="65" y="104">clk</text>
+    <circ-port dir="in" pin="80,140" x="50" y="100"/>
+    <text font-family="SansSerif" font-size="11" text-anchor="end" x="255" y="64">q</text>
+    <circ-port dir="out" pin="720,60" x="270" y="60"/>
+    <circ-anchor facing="east" x="270" y="60"/>
+    </appear>
+    <comp lib="0" loc="(80,60)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="32"/><a name="label" val="d"/></comp>
+    <wire from="(80,60)" to="(100,60)"/>
+    <comp lib="0" loc="(100,60)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="32"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(80,100)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="1"/><a name="label" val="we"/></comp>
+    <wire from="(80,100)" to="(100,100)"/>
+    <comp lib="0" loc="(100,100)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="we"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(80,140)" name="Pin"><a name="appearance" val="classic"/><a name="width" val="1"/><a name="label" val="clk"/></comp>
+    <wire from="(80,140)" to="(100,140)"/>
+    <comp lib="0" loc="(100,140)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="10" loc="(600,70)" name="mux2_32"></comp>
+    <wire from="(360,70)" to="(380,70)"/>
+    <comp lib="0" loc="(360,70)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,90)" to="(380,90)"/>
+    <comp lib="0" loc="(360,90)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="d"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,110)" to="(380,110)"/>
+    <comp lib="0" loc="(360,110)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="we"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(600,70)" to="(620,70)"/>
+    <comp lib="0" loc="(620,70)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="32"/><a name="label" val="nxt"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp loc="(600,170)" name="reg32"></comp>
+    <wire from="(360,170)" to="(380,170)"/>
+    <comp lib="0" loc="(360,170)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="nxt"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(360,190)" to="(380,190)"/>
+    <comp lib="0" loc="(360,190)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="1"/><a name="label" val="clk"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <wire from="(600,170)" to="(620,170)"/>
+    <comp lib="0" loc="(620,170)" name="Tunnel"><a name="facing" val="west"/><a name="width" val="32"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+    <comp lib="0" loc="(720,60)" name="Pin"><a name="appearance" val="classic"/><a name="facing" val="west"/><a name="output" val="true"/><a name="width" val="32"/><a name="label" val="q"/><a name="radix" val="16"/></comp>
+    <wire from="(700,60)" to="(720,60)"/>
+    <comp lib="0" loc="(700,60)" name="Tunnel"><a name="facing" val="east"/><a name="width" val="32"/><a name="label" val="q"/><a name="labelfont" val="SansSerif plain 9"/></comp>
+  </circuit>
+</project>
