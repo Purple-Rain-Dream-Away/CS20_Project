@@ -1863,6 +1863,10 @@
       <a name="label" val="A24"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
+    <comp lib="0" loc="(110,280)" name="Tunnel">
+      <a name="label" val="SUB_OR_NEG"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
     <comp lib="0" loc="(120,200)" name="Pin">
       <a name="appearance" val="classic"/>
     </comp>
@@ -2437,7 +2441,7 @@
     </comp>
     <comp lib="0" loc="(1590,90)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(160,130)" name="Tunnel">
@@ -2474,7 +2478,7 @@
     </comp>
     <comp lib="0" loc="(240,1040)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,1070)" name="Tunnel">
@@ -2484,12 +2488,12 @@
     </comp>
     <comp lib="0" loc="(240,1110)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,130)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,160)" name="Tunnel">
@@ -2504,7 +2508,7 @@
     </comp>
     <comp lib="0" loc="(240,200)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,230)" name="Tunnel">
@@ -2514,7 +2518,7 @@
     </comp>
     <comp lib="0" loc="(240,270)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,300)" name="Tunnel">
@@ -2524,7 +2528,7 @@
     </comp>
     <comp lib="0" loc="(240,340)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,370)" name="Tunnel">
@@ -2534,7 +2538,7 @@
     </comp>
     <comp lib="0" loc="(240,410)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,440)" name="Tunnel">
@@ -2544,7 +2548,7 @@
     </comp>
     <comp lib="0" loc="(240,480)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,510)" name="Tunnel">
@@ -2554,7 +2558,7 @@
     </comp>
     <comp lib="0" loc="(240,550)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,580)" name="Tunnel">
@@ -2564,12 +2568,12 @@
     </comp>
     <comp lib="0" loc="(240,60)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,620)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,650)" name="Tunnel">
@@ -2579,7 +2583,7 @@
     </comp>
     <comp lib="0" loc="(240,690)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,720)" name="Tunnel">
@@ -2589,7 +2593,7 @@
     </comp>
     <comp lib="0" loc="(240,760)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,790)" name="Tunnel">
@@ -2599,7 +2603,7 @@
     </comp>
     <comp lib="0" loc="(240,830)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,860)" name="Tunnel">
@@ -2614,7 +2618,7 @@
     </comp>
     <comp lib="0" loc="(240,900)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(240,930)" name="Tunnel">
@@ -2624,7 +2628,7 @@
     </comp>
     <comp lib="0" loc="(240,970)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(340,1020)" name="Tunnel">
@@ -2691,6 +2695,16 @@
       <a name="label" val="Bp13"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
+    <comp lib="0" loc="(40,260)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SUB"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(40,300)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NEG"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
     <comp lib="0" loc="(40,370)" name="Splitter">
       <a name="appear" val="right"/>
       <a name="fanout" val="32"/>
@@ -2710,7 +2724,7 @@
     </comp>
     <comp lib="0" loc="(410,1040)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,1070)" name="Tunnel">
@@ -2720,12 +2734,12 @@
     </comp>
     <comp lib="0" loc="(410,1110)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,130)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,160)" name="Tunnel">
@@ -2740,7 +2754,7 @@
     </comp>
     <comp lib="0" loc="(410,200)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,230)" name="Tunnel">
@@ -2750,7 +2764,7 @@
     </comp>
     <comp lib="0" loc="(410,270)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,300)" name="Tunnel">
@@ -2760,7 +2774,7 @@
     </comp>
     <comp lib="0" loc="(410,340)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,370)" name="Tunnel">
@@ -2770,7 +2784,7 @@
     </comp>
     <comp lib="0" loc="(410,410)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,440)" name="Tunnel">
@@ -2780,7 +2794,7 @@
     </comp>
     <comp lib="0" loc="(410,480)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,510)" name="Tunnel">
@@ -2790,7 +2804,7 @@
     </comp>
     <comp lib="0" loc="(410,550)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,580)" name="Tunnel">
@@ -2800,12 +2814,12 @@
     </comp>
     <comp lib="0" loc="(410,60)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,620)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,650)" name="Tunnel">
@@ -2815,7 +2829,7 @@
     </comp>
     <comp lib="0" loc="(410,690)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,720)" name="Tunnel">
@@ -2825,7 +2839,7 @@
     </comp>
     <comp lib="0" loc="(410,760)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,790)" name="Tunnel">
@@ -2835,7 +2849,7 @@
     </comp>
     <comp lib="0" loc="(410,830)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,860)" name="Tunnel">
@@ -2850,7 +2864,7 @@
     </comp>
     <comp lib="0" loc="(410,900)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(410,930)" name="Tunnel">
@@ -2860,7 +2874,7 @@
     </comp>
     <comp lib="0" loc="(410,970)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SUB"/>
+      <a name="label" val="SUB_OR_NEG"/>
       <a name="labelfont" val="SansSerif bold 8"/>
     </comp>
     <comp lib="0" loc="(510,1020)" name="Tunnel">
@@ -3285,6 +3299,7 @@
     <comp lib="0" loc="(960,50)" name="Constant">
       <a name="value" val="0x0"/>
     </comp>
+    <comp lib="1" loc="(100,280)" name="OR Gate"/>
     <comp lib="1" loc="(320,1020)" name="XOR Gate"/>
     <comp lib="1" loc="(320,1090)" name="XOR Gate"/>
     <comp lib="1" loc="(320,110)" name="XOR Gate"/>
@@ -3351,6 +3366,7 @@
     <comp lib="4" loc="(890,990)" name="mux2_1"/>
     <comp loc="(1830,50)" name="adder_32"/>
     <wire from="(100,130)" to="(160,130)"/>
+    <wire from="(100,280)" to="(110,280)"/>
     <wire from="(100,40)" to="(160,40)"/>
     <wire from="(1020,1030)" to="(1040,1030)"/>
     <wire from="(1020,1110)" to="(1040,1110)"/>
@@ -3457,6 +3473,8 @@
     <wire from="(320,810)" to="(340,810)"/>
     <wire from="(320,880)" to="(340,880)"/>
     <wire from="(320,950)" to="(340,950)"/>
+    <wire from="(40,260)" to="(50,260)"/>
+    <wire from="(40,300)" to="(50,300)"/>
     <wire from="(410,1000)" to="(430,1000)"/>
     <wire from="(410,1040)" to="(430,1040)"/>
     <wire from="(410,1070)" to="(430,1070)"/>
